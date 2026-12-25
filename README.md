@@ -1,4 +1,6 @@
-﻿# Legacy Monolith to Java 21 (Virtual Threads) Modernization
+﻿[![Java 21 Maven CI](https://github.com)](https://github.com)
+
+# Legacy Monolith to Java 21 (Virtual Threads) Modernization
 
 A side-by-side backend modernization and performance tuning case study built with **Java 21**, **Spring Boot**, and **Azure SQL / SQL Server**. Demonstrates how combining **Project Loom Virtual Threads** with **JPA `JOIN FETCH` query optimization** eliminates thread-pool exhaustion and N+1 database bottlenecks—achieving a **9.6x throughput increase** under concurrent load.
 
@@ -71,3 +73,4 @@ SampleThread  : VirtualThread[#229,tomcat-handler-123]/runnable@ForkJoinPool-1-w
    ```powershell
    .\benchmark.ps1 -Mode modern -Requests 60
    ```
+

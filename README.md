@@ -1,4 +1,4 @@
-﻿[![Java 21 Maven CI](https://github.com)](https://github.com)
+﻿[![Java 21 Maven CI](https://https://github.com/actions/workflows/ci.yml/badge.svg)](https://https://github.com/actions/workflows/ci.yml)
 
 # Legacy Monolith to Java 21 (Virtual Threads) Modernization
 
@@ -73,4 +73,5 @@ SampleThread  : VirtualThread[#229,tomcat-handler-123]/runnable@ForkJoinPool-1-w
    ```powershell
    .\benchmark.ps1 -Mode modern -Requests 60
    ```
+
 

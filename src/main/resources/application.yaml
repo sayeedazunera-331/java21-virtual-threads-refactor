@@ -1,0 +1,29 @@
+server:
+  port: 8081
+  tomcat:
+    threads:
+      max: 20 # Simulates a constrained legacy servlet thread pool
+
+spring:
+  application:
+    name: modernization-demo
+
+  threads:
+    virtual:
+      enabled: true # We will benchmark 'false' (Legacy) first, then flip to 'true' (Java 21)!
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=order_modernization;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: YourStrong@Password123
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    hikari:
+      maximum-pool-size: 30
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
